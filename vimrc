@@ -50,7 +50,7 @@ set directory=~/.swp,/tmp
 set ttymouse=xterm2
 
 " Enable mouse use in all modes
-set mouse=-a
+set mouse-=a
 
 " toggle colored right border after 80 chars
 set colorcolumn=81
