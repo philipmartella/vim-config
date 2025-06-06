@@ -49,8 +49,8 @@ set directory=~/.swp,/tmp
 " Must be one of: xterm, xterm2, netterm, dec, jsbterm, pterm
 set ttymouse=xterm2
 
-" Enable mouse use in all modes
-set mouse=-a
+" Disable mouse command use in all modes
+set mouse=
 
 " toggle colored right border after 80 chars
 set colorcolumn=81
