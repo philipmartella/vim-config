@@ -46,7 +46,7 @@ hi TabLineSel               cterm=none ctermfg=white ctermbg=none
 hi TabLineMod               cterm=underline
 hi Title	                  ctermbg=none ctermfg=10 guifg=indianred
 hi VertSplit                cterm=none ctermbg=53 ctermfg=0 guibg=#c2bfa5 guifg=grey50 gui=none
-hi Visual	                  cterm=reverse ctermbg=0 gui=none guifg=khaki guibg=olivedrab
+hi Visual	                  cterm=bold ctermbg=4 ctermfg=none gui=none guifg=khaki guibg=olivedrab
 hi VisualNOS                cterm=bold,underline
 hi WarningMsg               ctermfg=1 guifg=salmon
 hi WildMenu                 ctermfg=0 ctermbg=3
